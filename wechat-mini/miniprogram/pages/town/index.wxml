@@ -1,0 +1,22 @@
+
+<view class="page">
+  <view class="heading">雪夜小镇</view>
+  <view class="intro">跟着脚步走进小镇，和居民一起装点圣诞。</view>
+  <view class="frame">
+    <view wx:if="{{visiting}}" class="toolbar">
+      <text>已布置 <text class="count">{{count}} / 6</text></text>
+      <button wx:if="{{celebrating}}" class="reset" bindtap="restart">再布置一次</button>
+    </view>
+    <view class="scene">
+      <canvas type="2d" id="town" class="canvas" aria-label="雪夜里的木屋、圣诞树、广场和小桥"></canvas>
+      <block wx:if="{{!visiting && ready}}">
+        <view class="welcome speech">Welcome!</view>
+        <button class="start" bindtap="start">Start</button>
+      </block>
+      <view wx:if="{{road}}" class="road speech" style="left:{{road.left}}%;top:{{road.top}}%">Merry Christmas!</view>
+      <button wx:if="{{marker}}" class="marker" style="left:{{marker.left}}%;top:{{marker.top}}%" bindtap="decorate" data-id="{{marker.id}}"><text>✦ {{marker.label}}</text></button>
+      <view wx:if="{{celebrating}}" class="greeting">✦　Merry Christmas!　✦</view>
+      <view wx:if="{{!ready}}" class="loading">{{error || '正在准备小镇…'}}</view>
+    </view>
+  </view>
+</view>

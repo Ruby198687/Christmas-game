@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/town/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "雪夜小镇",
+    "navigationBarBackgroundColor": "#141a2e",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#101629"
+  }
+}

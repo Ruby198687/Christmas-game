@@ -1,0 +1,9 @@
+{
+  "appid": "touristappid",
+  "projectname": "snowy-christmas-town",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "setting": {
+    "es6": true
+  }
+}
